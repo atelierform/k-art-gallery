@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K Art Gallery — ورشة تصنيع التابلوهات · الطالبية، الجيزة</title>
+<meta name="description" content="K Art Gallery — مصنع متكامل لتصنيع التابلوهات في الطالبية، الجيزة. أكريليك بارز، مرايا، خامات قماش وحرير وكانفس، بمقاسات 140×70 و120×60 و120×80 وحسب الطلب. الطلب على واتساب.">
+<meta name="theme-color" content="#EFE6D6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="K Art Gallery — ورشة تصنيع التابلوهات">
+<meta property="og:description" content="من الورشة على الحيطة: تابلوهات أكريليك بارز ومرايا وخامات قماش، بمقاس يليق ببيتك. الطالبية، الجيزة.">
+<meta property="og:image" content="assets/img/hero-1200.webp">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plex-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/art-c-600.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="assets/js/vendor/three.min.js" as="script" fetchpriority="low">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<a class="skip" href="#work">تخطَّ إلى الأعمال</a>
+
+<header class="site-head" id="siteHead">
+  <a class="brand" href="#top" aria-label="K Art Gallery — الرئيسية">
+    <span class="brand-mark">K</span>
+    <span class="brand-word">ART<em>GALLERY</em></span>
+  </a>
+  <nav class="nav" aria-label="أقسام الموقع">
+    <a href="#work">الأعمال</a>
+    <a href="#craft">الخامات</a>
+    <a href="#sizes">المقاسات</a>
+    <a href="#wall">على الحيطة</a>
+  </nav>
+  <a class="btn btn-gold btn-head" href="https://wa.me/201019631330?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%A7%D8%A8%D9%84%D9%88%D9%87" target="_blank" rel="noopener">اطلب على واتساب</a>
+</header>
+
+<div id="cursor" aria-hidden="true"></div>
+
+<aside class="edge-label" aria-hidden="true">K ART GALLERY · GIZA · EGYPT</aside>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-en">THE WORKSHOP</span><span class="dot"></span>ورشة تابلوهات · الطالبية، الجيزة</p>
+      <h1 class="display">
+        <span class="line"><span>من الورشة</span></span>
+        <span class="line"><span>على الحيطة</span></span>
+      </h1>
+      <p class="lede">مصنع متكامل لتصنيع التابلوهات: أكريليك بارز، مرايا، وخامات قماش وحرير وكانفس — بمقاس يليق بحيطة بيتك، وتنفيذ حسب طلبك.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://wa.me/201019631330?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%A7%D8%A8%D9%84%D9%88%D9%87" target="_blank" rel="noopener">اطلب على واتساب</a>
+        <a class="btn btn-ghost" href="#work">شوف الأعمال</a>
+      </div>
+      <p class="hero-note"><span dir="ltr" class="num">0101 963 1330</span><span class="dot"></span>الطلب برسالة واتساب، ومعاها صورة المكان</p>
+    </div>
+
+    <figure class="hero-figure" data-parallax="0.06">
+      <div class="hero-frame hero-3d" id="hero3d">
+        <div class="hero-poster" aria-hidden="true">
+          <span class="hp-glow"></span>
+          <span class="hp-plate"><span class="hp-mat"><img src="assets/img/art-c-600.webp" alt="" width="600" height="428" fetchpriority="high" decoding="async"></span></span>
+        </div>
+        <canvas id="heroCanvas" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;display:block;max-width:100%;max-height:100%"></canvas>
+      </div>
+      <figcaption class="plate"><span class="plate-num">01</span> من أعمال الورشة — على الحيطة</figcaption>
+    </figure>
+
+    <div class="hero-wire" aria-hidden="true"></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee-wrap" aria-label="آيات من أعمال الورشة">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ</span><span class="sep">✦</span>
+        <span>رَبِّ أَنزِلْنِي مُنزَلًا مُّبَارَكًا</span><span class="sep">✦</span>
+        <span>وَكَانَ فَضْلُ اللَّهِ عَلَيْكَ عَظِيمًا</span><span class="sep">✦</span>
+        <span>الْحَمْدُ لِلَّهِ</span><span class="sep">✦</span>
+        <span>وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَى</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT / MATERIALS -->
+  <section class="section craft" id="craft">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="eyebrow-en">MATERIALS</span><span class="dot"></span>الخامات والتفاصيل</p>
+      <h2 class="display-2">الفرق كله في التفاصيل</h2>
+    </div>
+
+    <ol class="craft-list">
+      <li class="craft-item reveal">
+        <span class="craft-num">01</span>
+        <h3>أكريليك بارز ٧ مم</h3>
+        <p>الحروف بتطلع من سطح اللوحة بسمك ٧ مم، فالضوء بيقع عليها وبتدي عمق وإحساس إن الكلام محفور مش مطبوع.</p>
+      </li>
+      <li class="craft-item reveal">
+        <span class="craft-num">02</span>
+        <h3>مرايا وتطعيم</h3>
+        <p>لمسات مرايا وتطعيم داكن داخل الحروف، بتزود فخامة التصميم وبتخلي القطعة تلمع بهدوء مع نور الأوضة.</p>
+      </li>
+      <li class="craft-item reveal">
+        <span class="craft-num">03</span>
+        <h3>قماش وحرير وكانفس</h3>
+        <p>خلفيات من قماش تركي أو خامة حرير أو كانفس عالي الجودة، بتحافظ على ثبات اللون وملمس اللوحة.</p>
+      </li>
+      <li class="craft-item reveal">
+        <span class="craft-num">04</span>
+        <h3>فريم وشاسيه</h3>
+        <p>فريم مودن بيكمّل أناقة القطعة، وشاسيه خشب متين جوه — والمقاس بيتظبط على مقاس طلبك.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- WORKSHOP (sticky) -->
+  <section class="workshop" id="workshop">
+    <div class="workshop-sticky">
+      <figure class="ws-frame">
+        <img class="ws-img is-active" src="assets/img/k21-900.webp" width="900" height="1600" alt="قطعة تابلوه كبيرة بتتحمل جوه الورشة" loading="lazy" decoding="async">
+        <img class="ws-img" src="assets/img/k40-900.webp" width="900" height="1600" alt="شاسيه وفريم تابلوه في الورشة" loading="lazy" decoding="async">
+        <img class="ws-img" src="assets/img/k54-900.webp" width="900" height="1600" alt="قطعة تابلوه قبل تعليقها" loading="lazy" decoding="async">
+      </figure>
+      <p class="ws-cap" id="wsCap">داخل الورشة</p>
+    </div>
+
+    <div class="workshop-steps">
+      <p class="eyebrow"><span class="eyebrow-en">IN THE WORKSHOP</span><span class="dot"></span>من جوه الورشة</p>
+      <article class="ws-step" data-step="0">
+        <h3>بنختار الخامة الأول</h3>
+        <p>قماش، حرير، أو كانفس — الخلفية بتتحدد على حسب التصميم ونور المكان اللي هيتعلق فيه.</p>
+      </article>
+      <article class="ws-step" data-step="1">
+        <h3>وبعدين بنبني القطعة</h3>
+        <p>أكريليك بارز، تطعيم، ومرايا — كل تفصيلة بتتظبط على مقاس التابلوه قبل الفريم.</p>
+      </article>
+      <article class="ws-step" data-step="2">
+        <h3>وآخر خطوة: الفريم</h3>
+        <p>الفريم بيقفل القطعة، وبيتظبط على المقاس النهائي — من ٧٠ سم لحد المقاسات الكبيرة.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="band" aria-label="آية">
+    <img class="band-img" src="assets/img/art-c-1200.webp" width="1200" height="855" alt="تابلوه بخط بارز على حيطة" loading="lazy" decoding="async" data-parallax="0.08">
+    <p class="band-quote reveal">وَكَانَ فَضْلُ اللَّهِ عَلَيْكَ عَظِيمًا</p>
+  </section>
+
+  <!-- WORK -->
+  <section class="section work" id="work">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="eyebrow-en">THE WORK</span><span class="dot"></span>من أعمال الورشة</p>
+      <h2 class="display-2">قطع خرجت من هنا</h2>
+      <p class="section-sub">صور حقيقية من شغل الورشة — اضغط على أي قطعة تكبر.</p>
+    </div>
+
+    <div class="hang" id="hang">
+      <button class="piece reveal" data-src="assets/img/k22-1440.webp" data-full="assets/img/k22-1440.webp" data-num="01" aria-label="عرض القطعة 01">
+        <img src="assets/img/k22-900.webp" srcset="assets/img/k22-600.webp 600w, assets/img/k22-900.webp 900w, assets/img/k22-1440.webp 1440w" sizes="(max-width:700px) 88vw, 34vw" width="900" height="1600" alt="تابلوه بخط عربي بارز على خلفية كريمي" loading="lazy" decoding="async">
+        <span class="piece-tag">01</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k27-900.webp" data-num="02" aria-label="عرض القطعة 02">
+        <img src="assets/img/k27-900.webp" srcset="assets/img/k27-600.webp 600w, assets/img/k27-900.webp 900w, assets/img/k27-1440.webp 1440w" sizes="(max-width:700px) 88vw, 26vw" width="900" height="1600" alt="تابلوه طويل بخط عربي داكن" loading="lazy" decoding="async">
+        <span class="piece-tag">02</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k35-900.webp" data-num="03" aria-label="عرض القطعة 03">
+        <img src="assets/img/k35-900.webp" srcset="assets/img/k35-600.webp 600w, assets/img/k35-900.webp 900w, assets/img/k35-1440.webp 1440w" sizes="(max-width:700px) 88vw, 30vw" width="900" height="1600" alt="تابلوه بخط ذهبي وأسود" loading="lazy" decoding="async">
+        <span class="piece-tag">03</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k47-900.webp" data-num="04" aria-label="عرض القطعة 04">
+        <img src="assets/img/k47-900.webp" srcset="assets/img/k47-600.webp 600w, assets/img/k47-900.webp 900w, assets/img/k47-1440.webp 1440w" sizes="(max-width:700px) 88vw, 34vw" width="900" height="1600" alt="تابلوه بخط ذهبي على خامة قماش" loading="lazy" decoding="async">
+        <span class="piece-tag">04</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k39-900.webp" data-num="05" aria-label="عرض القطعة 05">
+        <img src="assets/img/k39-900.webp" srcset="assets/img/k39-600.webp 600w, assets/img/k39-900.webp 900w, assets/img/k39-1440.webp 1440w" sizes="(max-width:700px) 88vw, 26vw" width="900" height="1600" alt="تابلوه بخط بارز على خلفية فاتحة" loading="lazy" decoding="async">
+        <span class="piece-tag">05</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k50-900.webp" data-num="06" aria-label="عرض القطعة 06">
+        <img src="assets/img/k50-900.webp" srcset="assets/img/k50-600.webp 600w, assets/img/k50-900.webp 900w" sizes="(max-width:700px) 88vw, 30vw" width="900" height="1600" alt="تابلوه بألوان وردي ورمادي" loading="lazy" decoding="async">
+        <span class="piece-tag">06</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k51-900.webp" data-num="07" aria-label="عرض القطعة 07">
+        <img src="assets/img/k51-900.webp" srcset="assets/img/k51-600.webp 600w, assets/img/k51-900.webp 900w" sizes="(max-width:700px) 88vw, 34vw" width="900" height="1600" alt="تابلوه بخط عربي ذهبي" loading="lazy" decoding="async">
+        <span class="piece-tag">07</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k55-900.webp" data-num="08" aria-label="عرض القطعة 08">
+        <img src="assets/img/k55-900.webp" srcset="assets/img/k55-600.webp 600w, assets/img/k55-900.webp 900w" sizes="(max-width:700px) 88vw, 26vw" width="900" height="1600" alt="تابلوه بخط عربي على خلفية كريمي" loading="lazy" decoding="async">
+        <span class="piece-tag">08</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k45-900.webp" data-num="09" aria-label="عرض القطعة 09">
+        <img src="assets/img/k45-900.webp" srcset="assets/img/k45-600.webp 600w, assets/img/k45-900.webp 900w" sizes="(max-width:700px) 88vw, 30vw" width="900" height="1600" alt="تابلوه معلق فوق كنبة في بيت" loading="lazy" decoding="async">
+        <span class="piece-tag">09</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k52-1080.webp" data-num="10" aria-label="عرض القطعة 10">
+        <img src="assets/img/k52-900.webp" srcset="assets/img/k52-600.webp 600w, assets/img/k52-900.webp 900w" sizes="(max-width:700px) 88vw, 34vw" width="900" height="900" alt="تابلوه معلق فوق كنبة كريمي" loading="lazy" decoding="async">
+        <span class="piece-tag">10</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k31-900.webp" data-num="11" aria-label="عرض القطعة 11">
+        <img src="assets/img/k31-900.webp" srcset="assets/img/k31-600.webp 600w, assets/img/k31-900.webp 900w, assets/img/k31-1440.webp 1440w" sizes="(max-width:700px) 88vw, 26vw" width="900" height="1600" alt="تابلوه بخامة قماش وفريم داكن" loading="lazy" decoding="async">
+        <span class="piece-tag">11</span>
+      </button>
+      <button class="piece reveal" data-src="assets/img/k53-900.webp" data-num="12" aria-label="عرض القطعة 12">
+        <img src="assets/img/k53-900.webp" srcset="assets/img/k53-600.webp 600w, assets/img/k53-900.webp 900w, assets/img/k53-1440.webp 1440w" sizes="(max-width:700px) 78vw, 30vw" width="900" height="1600" alt="تابلوه بخط عربي بارز في الورشة" loading="lazy" decoding="async">
+        <span class="piece-tag">12</span>
+      </button>
+    </div>
+
+    <p class="work-more reveal">فيه أكتر على تيك توك — <a href="https://www.tiktok.com/@k_art_gallery" target="_blank" rel="noopener">صفحة الورشة <span class="en" dir="ltr">@k_art_gallery</span></a></p>
+  </section>
+
+  <!-- SIZES -->
+  <section class="section sizes" id="sizes">
+    <div class="section-head reveal">
+      <p class="eyebrow"><span class="eyebrow-en">SIZES</span><span class="dot"></span>المقاسات</p>
+      <h2 class="display-2">المقاس اللي يظبط على الحيطة</h2>
+      <p class="section-sub">المقاسات اللي بنشتغل بيها أكتر — وأي مقاس تاني بيتنفذ حسب الطلب.</p>
+    </div>
+
+    <div class="size-row">
+      <figure class="size-card reveal" style="--w:140; --h:70">
+        <div class="size-rect-wrap"><div class="size-rect"><span>140 × 70</span></div></div>
+        <figcaption><b>140 × 70 سم</b><span>عريضة — فوق كنبة أو ريسيبشن</span></figcaption>
+      </figure>
+      <figure class="size-card reveal" style="--w:120; --h:60">
+        <div class="size-rect-wrap"><div class="size-rect"><span>120 × 60</span></div></div>
+        <figcaption><b>120 × 60 سم</b><span>مقاس متوسط لممر أو مدخل</span></figcaption>
+      </figure>
+      <figure class="size-card reveal" style="--w:120; --h:80">
+        <div class="size-rect-wrap"><div class="size-rect"><span>120 × 80</span></div></div>
+        <figcaption><b>120 × 80 سم</b><span>أعلى شوية — لحيطة واسعة</span></figcaption>
+      </figure>
+      <figure class="size-card size-card--custom reveal">
+        <div class="size-rect-wrap"><div class="size-rect size-rect--custom"><span>+</span></div></div>
+        <figcaption><b>مقاس على طلبك</b><span>قولنا مقاس الحيطة وإحنا نظبّطه</span></figcaption>
+      </figure>
+    </div>
+    <p class="size-note reveal">الرسومات على نفس النسب الحقيقية بين المقاسات — عشان تشوف الفرق قبل ما تختار.</p>
+  </section>
+
+  <!-- WALL PREVIEW -->
+  <section class="wall" id="wall">
+    <div class="wall-head reveal">
+      <p class="eyebrow"><span class="eyebrow-en">ON YOUR WALL</span><span class="dot"></span>جرّبها على الحيطة</p>
+      <h2 class="display-2">شوف المقاس قبل ما تطلب</h2>
+      <p class="section-sub">اختار قطعة، حرّك المقاس، وغيّر لون الحيطة والإضاءة — وشوف القطعة واقفة على الحيطة بمقاسها الحقيقي، والضوء بيتحرك عليها.</p>
+    </div>
+
+    <div class="wall-grid">
+      <div class="wall-stage" id="wallStage" data-wall="cream">
+        <div class="wall-ceiling" aria-hidden="true"></div>
+        <div class="wall-piece" id="wallPiece">
+          <img id="wallImg" src="assets/img/art-c-1200.webp" width="1200" height="855" alt="معاينة التابلوه على الحيطة">
+        </div>
+        <div class="wall-sofa" aria-hidden="true">
+          <svg viewBox="0 0 420 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M18 96V62c0-8 6-14 14-14h356c8 0 14 6 14 14v34"/>
+            <path d="M18 96h384"/>
+            <path d="M40 96V78h340v18"/>
+            <path d="M60 78V56c0-6 5-11 11-11h278c6 0 11 5 11 11v22"/>
+            <path d="M8 96v-18c0-6 5-11 11-11s11 5 11 11v18M390 96v-18c0-6 5-11 11-11s11 5 11 11v18"/>
+          </svg>
+        </div>
+        <div class="wall-floor" aria-hidden="true"></div>
+        <div class="wall-scale" id="wallScale" aria-hidden="true"><span>٢٫٨ م</span></div>
+        <canvas id="wallCanvas" style="position:absolute;inset:0;width:100%;height:100%;display:block;max-width:100%;max-height:100%" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="wall-controls">
+        <fieldset class="ctrl">
+          <legend>القطعة</legend>
+          <div class="thumbs" role="group" aria-label="اختيار القطعة">
+            <button class="thumb is-on" data-img="assets/img/art-c-1200.webp" aria-pressed="true"><img src="assets/img/art-c-600.webp" alt="قطعة ١" width="600" height="428"></button>
+            <button class="thumb" data-img="assets/img/art-b-1200.webp" aria-pressed="false"><img src="assets/img/art-b-600.webp" alt="قطعة ٢" width="600" height="476"></button>
+            <button class="thumb" data-img="assets/img/art-d-1200.webp" aria-pressed="false"><img src="assets/img/art-d-600.webp" alt="قطعة ٣" width="600" height="600"></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="ctrl">
+          <legend>المقاس <output id="sizeOut" dir="ltr">140 × 70 سم</output></legend>
+          <div class="presets" role="group" aria-label="مقاسات جاهزة">
+            <button class="preset is-on" data-w="140" data-h="70">140×70</button>
+            <button class="preset" data-w="120" data-h="60">120×60</button>
+            <button class="preset" data-w="120" data-h="80">120×80</button>
+          </div>
+          <label class="slider"><span>العرض <b id="wOut" dir="ltr">140</b> سم</span>
+            <input id="wRange" type="range" min="60" max="200" step="5" value="140" aria-label="عرض التابلوه بالسنتيمتر">
+          </label>
+          <label class="slider"><span>الارتفاع <b id="hOut" dir="ltr">70</b> سم</span>
+            <input id="hRange" type="range" min="40" max="140" step="5" value="70" aria-label="ارتفاع التابلوه بالسنتيمتر">
+          </label>
+        </fieldset>
+
+        <fieldset class="ctrl">
+          <legend>لون الحيطة</legend>
+          <div class="swatches" role="group" aria-label="لون الحيطة">
+            <button class="swatch is-on" data-wall="cream" aria-pressed="true"><span></span>كريمي</button>
+            <button class="swatch" data-wall="white" aria-pressed="false"><span></span>أبيض</button>
+            <button class="swatch" data-wall="warm" aria-pressed="false"><span></span>بيج غامق</button>
+            <button class="swatch" data-wall="dark" aria-pressed="false"><span></span>فحمي</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="ctrl ctrl--light">
+          <legend>الإضاءة</legend>
+          <div class="lights" role="group" aria-label="الإضاءة">
+            <button class="light-btn is-on" data-light="day" aria-pressed="true">نهار</button>
+            <button class="light-btn" data-light="warm" aria-pressed="false">دافئ</button>
+            <button class="light-btn" data-light="gallery" aria-pressed="false">جاليري</button>
+          </div>
+        </fieldset>
+
+        <a class="btn btn-gold btn-wide" id="wallCta" href="https://wa.me/201019631330" target="_blank" rel="noopener">اطلب المقاس ده على واتساب</a>
+        <p class="ctrl-note">معاينة ثلاثية الأبعاد تقريبية — المقاس النهائي بيتأكد مع الورشة قبل التنفيذ.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="order" id="order">
+    <div class="order-inner">
+      <p class="eyebrow light"><span class="eyebrow-en">ORDER</span><span class="dot"></span>الطلب</p>
+      <h2 class="display-2 light">الطلب برسالة واتساب</h2>
+      <p class="order-lede">ابعتلنا صورة الحيطة أو المكان، ومعاها المقاس اللي في بالك — والورشة ترد عليك بالتفاصيل.</p>
+
+      <a class="order-phone" href="tel:+201019631330" dir="ltr">0101 963 1330</a>
+
+      <div class="order-grid">
+        <div class="order-col">
+          <h3>واتساب</h3>
+          <p><a href="https://wa.me/201019631330" target="_blank" rel="noopener">راسل الورشة على واتساب</a></p>
+          <p class="muted">الطلب والاستفسار على واتساب فقط.</p>
+        </div>
+        <div class="order-col">
+          <h3>الورشة</h3>
+          <p>شارع المهندس إبراهيم عباس،<br>الطالبية — الهرم، الجيزة</p>
+        </div>
+        <div class="order-col">
+          <h3>الأعمال</h3>
+          <p><a href="https://www.tiktok.com/@k_art_gallery" target="_blank" rel="noopener" class="en" dir="ltr">@k_art_gallery</a><br><span class="muted">تيك توك</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-brand">K ART <em>GALLERY</em></div>
+  <p class="foot-line">ورشة تصنيع التابلوهات — الطالبية، الجيزة</p>
+  <p class="foot-line muted"><span dir="ltr">0101 963 1330</span> · <a href="https://www.tiktok.com/@k_art_gallery" target="_blank" rel="noopener" class="en" dir="ltr">@k_art_gallery</a></p>
+  <p class="foot-copy muted">© <span id="year">2026</span> K Art Gallery</p>
+</footer>
+
+<a class="fab" href="https://wa.me/201019631330" target="_blank" rel="noopener" aria-label="واتساب الورشة">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.13c-1.55 0-3.07-.42-4.4-1.2l-.31-.19-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.29c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.22-8.23 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+</a>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض القطعة" hidden>
+  <button class="lb-close" id="lbClose" aria-label="إغلاق">✕</button>
+  <figure class="lb-figure">
+    <img id="lbImg" src="" alt="">
+    <figcaption>
+      <span class="lb-num" id="lbNum">01</span>
+      <span class="lb-text">من أعمال الورشة — ممكن تتعمل بمقاسك.</span>
+      <a class="btn btn-gold" id="lbCta" href="https://wa.me/201019631330" target="_blank" rel="noopener">اطلب زي دي على واتساب</a>
+    </figcaption>
+  </figure>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+<script>
+/* three.js is 600 KB: it downloads early (preloaded) but only runs after the poster has painted */
+(function () {
+  var started = false;
+  function boot() {
+    if (started) return; started = true;
+    var a = document.createElement('script');
+    a.src = 'assets/js/vendor/three.min.js';
+    a.onload = function () {
+      var b = document.createElement('script');
+      b.src = 'assets/js/wall3d.js';
+      document.body.appendChild(b);
+    };
+    document.body.appendChild(a);
+  }
+  function afterPaint() {
+    if (window.requestAnimationFrame) requestAnimationFrame(function () { requestAnimationFrame(boot); });
+    else setTimeout(boot, 60);
+  }
+  if (document.readyState === 'complete') afterPaint();
+  else window.addEventListener('load', afterPaint);
+  setTimeout(boot, 4000); /* slow connection: do not wait for every subresource */
+})();
+</script>
+</body>
+</html>
